@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>紹介と使い方 - EST キンシート</title>
+<style>
+  body { font-family: system-ui, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif; line-height: 1.8; max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; color: #1f2328; background: #fff; }
+  h1 { font-size: 22px; } h2 { font-size: 17px; margin-top: 28px; }
+  ol, ul { padding-left: 1.3em; } li { margin: 4px 0; }
+  .lead { font-size: 15px; }
+  .note { color: #59636e; font-size: 14px; }
+  .links a { margin-right: 16px; }
+  .badge { display: inline-block; font-size: 12px; color: #59636e; border: 1px solid #d8dee4; border-radius: 10px; padding: 1px 8px; margin-left: 6px; vertical-align: 1px; }
+  a { color: #0969da; }
+  @media (prefers-color-scheme: dark) { body { background: #16191d; color: #e6edf3; } .note, .badge { color: #9aa4ae; } .badge { border-color: #3a4048; } a { color: #4493f8; } }
+</style>
+</head>
+<body>
+<h1>EST キンシート — 紹介と使い方</h1>
+<p class="lead">kintone の一覧を、Excel のような<strong>表の画面</strong>で開いて、見て、直して、まとめて保存できる Chrome 拡張機能です。使うには kintone（cybozu.com）のアカウントが必要です。ほかのサイトでは何もしません。</p>
+<p class="note">現在はベータ版（無料版）です。ご意見・不具合のご報告は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSeByUjVUR70hkq1hH06SBKn8D5lloapOk6qhRX60QzvwMg2HA/viewform" rel="noopener noreferrer">お問い合わせフォーム</a>か goldgearloom@gmail.com までお寄せください。</p>
+
+<h2>始め方</h2>
+<ol>
+  <li>Chrome ウェブストアから「EST キンシート」を追加します。</li>
+  <li>kintone でアプリの<strong>一覧の画面</strong>を開き、ブラウザー右上のこの拡張機能のボタンを押します（サイドパネルが開きます）。</li>
+  <li>「シートで開く」を押すと、新しいタブに表が開きます。いま見ている一覧の<strong>列の並び・絞り込み・並べ替えは、そのまま引き継ぎます</strong>。</li>
+</ol>
+<p class="note">拡張機能を追加したあとは、<strong>画面右上（？）の「使い方」</strong>に、できること・操作・表の印・キーとマウスの説明がすべて入っています。</p>
+
+<h2>できること</h2>
+<ul>
+  <li>列の見出しから<strong>絞り込み・並べ替え</strong></li>
+  <li>セルを<strong>直接直す</strong>（文字・数値・日付・選択肢など）</li>
+  <li>ほかの表からコピーした範囲の<strong>貼り付け</strong>、下へコピー、まとめて空にする、<strong>元に戻す</strong></li>
+  <li>離れた行やセルを選ぶ</li>
+  <li><strong>行の追加・削除</strong>（削除は専用の確認画面で確かめてから）</li>
+  <li>見えている行と列を <strong>Excel ファイル（.xlsx）に書き出す</strong></li>
+  <li>列を隠す・並べ替える（この画面の中だけ。元のアプリの設定は変えません）</li>
+  <li>計算の列、条件付き書式、数値や日付の見せ方（タブを閉じると消えます）</li>
+  <li>行から詳細画面を開く</li>
+  <li>「アプリの情報」で、アプリの設定を見る（見るだけ）</li>
+</ul>
+
+<h2>保存する前に、確かめられます</h2>
+<ul>
+  <li>変えたセルには<strong>色</strong>が付き、変更の数が分かります。</li>
+  <li>前の値と新しい値の一覧を<strong>見てから送ります</strong>。</li>
+  <li>必須や入力の決まりは、送る前に確かめてお知らせします。</li>
+  <li>ほかの人が先に同じレコードを直していたときは<strong>上書きせず</strong>、どちらにするかを選べます。</li>
+  <li>送った直後なら、元の値に戻せます。</li>
+</ul>
+
+<h2>アクセス権のとおりに動きます</h2>
+<ul>
+  <li>直せないレコードや項目には<strong>鍵の印</strong>が付き、理由が分かります。</li>
+  <li>閲覧できない項目は出しません。</li>
+</ul>
+
+<h2>データの扱い</h2>
+<p>読み込んだ値は、この拡張機能の画面の中だけで使い、<strong>開発者のサーバーや AI など外部には送りません</strong>。ファイルに書き出したときを除き、値をパソコンに残しません。くわしくは<a href="https://goldgearloom.github.io/est-kinsheet-privacy/" rel="noopener noreferrer">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>一度に保存できる件数</h2>
+<p>一度に保存できるのは <strong>50 レコードまで</strong>です（1 件の中の複数のセルを直しても 1 件と数えます）。残りの変更はそのまま残るので、もう一度押すと続けられます。</p>
+
+<h2>有料版について<span class="badge">準備中</span></h2>
+<p>今の公開版は<strong>無料版だけ</strong>です。有料版（列の設定や計算の列を覚える・Excel から取り込む・ファイルの書き出しなど）は準備中で、今の版では使えません。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSeByUjVUR70hkq1hH06SBKn8D5lloapOk6qhRX60QzvwMg2HA/viewform" rel="noopener noreferrer">お問い合わせフォーム（Google フォーム）</a>か、メール（goldgearloom@gmail.com）でお送りください。フォーム・メールには、レコードの値や kintone のドメイン・個人情報を書かないでください。</p>
+
+<p class="links"><a href="https://goldgearloom.github.io/est-kinsheet-privacy/" rel="noopener noreferrer">プライバシーポリシー</a><a href="https://goldgearloom.github.io/est-kinsheet-privacy/history.html" rel="noopener noreferrer">更新履歴</a></p>
+<p class="note">「kintone」はサイボウズ株式会社の登録商標です。本拡張機能はサイボウズ株式会社とは関係のない、個人が開発したものです。</p>
+</body>
+</html>
